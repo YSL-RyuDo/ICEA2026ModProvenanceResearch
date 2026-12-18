@@ -6,6 +6,8 @@
 [![English](https://ysl-ryudo.github.io/assets/diagrams/language-en.svg)](README.md) [![한국어 (현재 언어)](https://ysl-ryudo.github.io/assets/diagrams/language-ko-current.svg)](README.ko.md) [![日本語](https://ysl-ryudo.github.io/assets/diagrams/language-ja.svg)](README.ja.md)
 <!-- /portfolio-languages -->
 
+[논문 (PDF)](paper/icea-2026-paper.pdf) · [영어 발표 자료 (PPTX)](presentation/icea-2026-en.pptx) · [실험 코드](scripts/) · [실험 결과](results/)
+
 **ICEA 2026: 논문 채택, 후속 연구 확장 중**
 
 [International Conference on Intelligent Computing and its Emerging Applications](https://icea-conf.github.io/2026/)
